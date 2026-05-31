@@ -1,4 +1,4 @@
-const CACHE_NAME = "task-meter-v1-cache-1";
+const CACHE_NAME = "task-meter-v1-cache-2";
 const ASSETS = [
   "./",
   "./index.html",

@@ -19,7 +19,7 @@ const presets = [
   { task: "Dog Care", category: "Other", minutes: 15, effort: 2, outcome: "Completed", label: "Dog Care", sub: "15 min · routine" },
   { task: "Project Build", category: "Work", minutes: 45, effort: 4, outcome: "Progress made", label: "Project Build", sub: "45 min · demanding" },
   { task: "Yard / Farm Work", category: "Household", minutes: 45, effort: 3, outcome: "Progress made", label: "Yard / Farm", sub: "45 min · focused" },
-  { task: "Relationship Logistics", category: "Other", minutes: 15, effort: 3, outcome: "Progress made", label: "Relationship Logistics", sub: "15 min · focused" }
+  { task: "Relationship", category: "Other", minutes: 15, effort: 3, outcome: "Progress made", label: "Relationship", sub: "15 min · focused" }
 ];
 
 const els = {
